@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wp-pseo/dynamic-block",
+	"title": "pSEO Dynamic Block",
+	"category": "widgets",
+	"icon": "admin-site-alt3",
+	"description": "Render template tokens live in the editor preview.",
+	"attributes": {
+		"template": {
+			"type": "string",
+			"default": ""
+		},
+		"previewData": {
+			"type": "object",
+			"default": {}
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./editor.js",
+	"textdomain": "wp-programmatic-seo"
+}
