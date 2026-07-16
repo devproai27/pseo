@@ -1,0 +1,50 @@
+.wp-pseo-spam-notice {
+	margin: 16px 0;
+}
+
+#wp-pseo-admin-app {
+	min-height: 400px;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.wp-pseo-dashboard-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin-top: 20px;
+}
+
+.wp-pseo-stat-card {
+	padding: 16px;
+	background: #f6f7f7;
+	border-radius: 4px;
+}
+
+.wp-pseo-stat-card h3 {
+	margin: 0 0 8px;
+	font-size: 14px;
+	color: #646970;
+}
+
+.wp-pseo-stat-card .stat-value {
+	font-size: 28px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.wp-pseo-queue-progress {
+	height: 8px;
+	background: #dcdcde;
+	border-radius: 4px;
+	overflow: hidden;
+	margin-top: 8px;
+}
+
+.wp-pseo-queue-progress-bar {
+	height: 100%;
+	background: #2271b1;
+	transition: width 0.3s ease;
+}
